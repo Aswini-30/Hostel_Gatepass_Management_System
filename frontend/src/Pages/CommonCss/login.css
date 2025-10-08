@@ -1,0 +1,82 @@
+/* login.css */
+.login-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #2b0349; /* purple background */
+}
+
+.login-page .login-container {
+  background: #fff;
+  padding: 50px 60px;
+  border-radius: 6px;
+  width: 450px;
+  box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.35);
+  text-align: center;
+}
+
+.login-page .login-container h2 {
+  margin-bottom: 30px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+.login-page .input-group {
+  margin-bottom: 25px;
+}
+
+.login-page .input-group input {   /* Added select */
+  width: 93%;
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+.login-page .input-group select {   /* Added select */
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.login-page .input-group input:focus,
+.login-page .input-group select:focus {  /* focus effect for select too */
+  border-color: #ff9900; /* orange highlight */
+  box-shadow: 0px 0px 6px rgba(255, 153, 0, 0.5);
+}
+
+.login-page .login-btn {
+  width: 100%;  /* fixed 107% to align with inputs */
+  padding: 14px;
+  border: none;
+  border-radius: 5px;
+  background: #2841ad; /* blue button */
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-page .login-btn:hover {
+  background: #218838;
+}
+
+.login-page a {
+  display: block;
+  margin-top: 15px;
+  font-size: 14px;
+  text-decoration: none;
+  color: #3a7bd5;
+}
+
+.login-page a:hover {
+  text-decoration: underline;
+}

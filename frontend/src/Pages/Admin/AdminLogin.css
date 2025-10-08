@@ -1,0 +1,158 @@
+/* Admin.css - for AdminLogin.jsx only */
+
+/* Full page container */
+.admin-login-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg,  #2b0349);
+  font-family: 'Arial', sans-serif;
+}
+
+/* Login card */
+.admin-login-container {
+  background-color: #fff;
+  padding: 50px 40px;
+  border-radius: 10px;
+  width: 400px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+/* Heading */
+.admin-login-container h2 {
+  margin-bottom: 30px;
+  color: #333;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* Input groups */
+.admin-input-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.admin-input-group input {
+  width: 92%;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.admin-input-group input:focus {
+  border-color: #4b6cb7;
+  box-shadow: 0 0 6px rgba(75, 108, 183, 0.5);
+}
+
+/* Buttons */
+.admin-login-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: #204db9;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.admin-login-btn:hover {
+  background-color: #2e4076;
+}
+
+/* Error messages */
+.admin-error {
+  color: #ff4d4d;
+  font-size: 14px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+/* Optional: Step indicator */
+.admin-step {
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #555;
+  text-align: center;
+}
+/* OTP group: input + button in one line */
+.otp-group {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.send-otp-btn {
+  padding: 12px 15px;
+  background-color: #2a55ba;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.send-otp-btn:hover {
+  background-color: #2c4598;
+}
+
+/* OTP group: input + button in one line */
+/* OTP group: input + button in one line */
+/* OTP group: stack vertically instead of side by side */
+.otp-group {
+  display: flex;
+  flex-direction: column;  /* stack input and button vertically */
+  align-items: stretch;    /* make button same width as input */
+  gap: 8px;
+}
+
+.otp-group input {
+  width: 92%;
+}
+
+.send-otp-btn {
+  padding: 10px;
+  background-color: #1749bf;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+  text-align: center;
+  width: 100%;   /* button full width below input */
+}
+
+.send-otp-btn:hover {
+  background-color: #3a54a0;
+}
+
+/* Back button as a proper button */
+.back-btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background-color: #fff;  /* white background */
+  color: #000;             /* black text */
+  border: 1px solid #ccc;  /* subtle border */
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #f0f0f0;  /* slightly darker on hover */
+  border-color: #999;
+}

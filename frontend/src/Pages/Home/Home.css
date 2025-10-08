@@ -1,0 +1,216 @@
+/* Container */
+.home-container {
+  font-family: 'Times New Roman', sans-serif;
+  text-align: center;
+  background-color: #f3efef;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #23304a;
+  padding: 15px 30px;
+  color: rgb(255, 255, 255);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.nav-links li:hover {
+  text-decoration: underline;
+}
+
+/* Ensure navbar links are white */
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+/* Optional: on hover, underline or change color */
+.nav-links a:hover {
+  text-decoration: underline;
+  color: #ddddff;
+}
+
+/* Welcome Section */
+.welcome-section {
+  margin: 40px auto;
+}
+
+.welcome-section h1 {
+  font-size: 34px;
+  margin-bottom: 10px;
+  color: #110f0f;
+  font-weight: bold;
+}
+
+.welcome-section p {
+  font-size: 18px;
+  color: #070606;
+}
+
+/* Roles Section */
+.roles {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin: 40px 0;
+}
+
+.role-card {
+  border: none;
+  padding: 30px 20px;
+  width: 220px;
+  height: 200px;
+  text-align: center;
+  border-radius: 12px;
+  color: white;
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.role-card .emoji {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+/* Different colors for each role */
+.role-card.admin {
+  background: #fab8f1;
+}
+
+.role-card.student {
+  background: #91c6f2;
+}
+
+.role-card.warden {
+  background: #a4a1f7;
+}
+
+.role-card.security {
+  background: #c5f8a7;
+}
+
+.role-card.parent{
+  background: #a7e9f8;
+}
+.login-btn {
+  background: white;
+  color: #2a3d66;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.login-btn:hover {
+  background: #2a3d66;
+  color: white;
+}
+
+/* Footer */
+.footer {
+  margin-top: auto;
+  background: #2a3d66;
+  color: white;
+  padding: 15px;
+  font-size: 14px;
+}
+
+/* Blink/Pop animation */
+@keyframes blinkEffect {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  25% {
+    transform: scale(1.05);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+  75% {
+    transform: scale(1.05);
+    opacity: 0.85;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.role-card:hover {
+  animation: blinkEffect 0.6s ease-in-out;
+  cursor: pointer;
+}
+
+/* About Section */
+.about-section {
+  margin-top: 40px;
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.about-section h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  text-align: center;
+  color: #1a1a1a;
+}
+
+/* Centered list */
+.about-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #333333;
+  width: fit-content;
+}
+
+.about-list li {
+  margin-bottom: 8px;
+  position: relative;
+  padding-left: 25px;
+}
+
+.about-list li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: green;
+  font-weight: bold;
+}
